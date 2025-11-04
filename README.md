@@ -1,1 +1,10 @@
+![photo_2025-11-04_13-42-26](https://github.com/user-attachments/assets/6029e443-f7b2-42f2-b78e-b3f2d0e80d34)
+![photo_2025-11-04_13-42-26 (2)](https://github.com/user-attachments/assets/e822e0df-12a7-4a90-b6bc-e2dfd70f5757)
+![photo_2025-11-04_13-42-26 (3)](https://github.com/user-attachments/assets/b2bb6500-7b42-4370-80c1-f2b1b11c1664)
+![photo_2025-11-04_13-42-26 (4)](https://github.com/user-attachments/assets/4842dc52-a949-474b-b996-8997e6d18e83)
+![photo_2025-11-04_13-42-26 (5)](https://github.com/user-attachments/assets/c40d3f9f-e05b-4673-9992-e7b1017518f4)
+![photo_2025-11-04_13-42-26 (6)](https://github.com/user-attachments/assets/c4158dc4-8cd1-4a37-b02f-cb4a09e77cff)
+![photo_2025-11-04_13-42-26 (7)](https://github.com/user-attachments/assets/0370a02c-adf9-46d6-b5d4-3dd5740367e5)
+![photo_2025-11-04_13-42-26 (8)](https://github.com/user-attachments/assets/c3d64b4e-9310-4d24-988f-cdf238256b0e)
+![photo_2025-11-04_13-42-26 (9)](https://github.com/user-attachments/assets/ed15901b-0c2e-420f-aff1-83854a24fb25)
 # exp-7
